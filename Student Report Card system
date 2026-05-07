@@ -1,0 +1,13 @@
+print("---Report Card---")
+name = input("Enter name of student:")
+class1 = input("Enter class")
+maths = int(input("Enter maths marks"))
+english = int(input("Enter english marks"))
+physics = int(input("Enter physics marks"))
+chemistery = int(input("Enter chemistery marks"))
+print("---Report---")
+print("Name:" , name ,"\n" "Class:" , class1)
+print("Subject wise marks:", "\n" "Maths:" , maths, "\n" "English:" , english,"\n" "Physics:" , physics, "\n" "Chemistery:" , chemistery)
+print("toal:", maths+physics+chemistery+english, "/ 500")
+t1 = maths+physics+chemistery+english
+print("Average:", t1/4)
